@@ -108,7 +108,7 @@ Persist is capable of storing different information differentiating it by an inp
 Not implemented yet.
 
 
-## Extra
+## Extras
 
 If you use the name parameter to call a configuration within the configuration file, you can in turn use the PersistByParam parameter that would rewrite the name of the parameter within the webconfig, in order to reuse the profile more than once in the configuration file.
 
